@@ -26,7 +26,8 @@ class Cashier {
 
         if(customerCnt % n == 0) {
 
-            total = total - (total * discount / 100.0);
+            // total = total - (total * discount / 100.0);
+            total = total * ((100 - discount) / 100.0);
         }
 
         return total;
