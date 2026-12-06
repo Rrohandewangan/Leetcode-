@@ -146,6 +146,7 @@
 | [1267-count-servers-that-communicate](https://github.com/Rrohandewangan/Leetcode-/tree/master/1267-count-servers-that-communicate) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Rrohandewangan/Leetcode-/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/Rrohandewangan/Leetcode-/tree/master/1631-path-with-minimum-effort) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Rrohandewangan/Leetcode-/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rrohandewangan/Leetcode-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
@@ -291,6 +292,7 @@
 | [1631-path-with-minimum-effort](https://github.com/Rrohandewangan/Leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Rrohandewangan/Leetcode-/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rrohandewangan/Leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Rrohandewangan/Leetcode-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Rrohandewangan/Leetcode-/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2747-count-zero-request-servers](https://github.com/Rrohandewangan/Leetcode-/tree/master/2747-count-zero-request-servers) |
@@ -571,6 +573,7 @@
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Rrohandewangan/Leetcode-/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Rrohandewangan/Leetcode-/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/Rrohandewangan/Leetcode-/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 ## Enumeration
 |  |
 | ------- |
@@ -687,4 +690,16 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Rrohandewangan/Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
