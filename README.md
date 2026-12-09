@@ -42,6 +42,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Rrohandewangan/Leetcode-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Rrohandewangan/Leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Rrohandewangan/Leetcode-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Rrohandewangan/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Rrohandewangan/Leetcode-/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rrohandewangan/Leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Rrohandewangan/Leetcode-/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -76,6 +77,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/Rrohandewangan/Leetcode-/tree/master/1248-count-number-of-nice-subarrays) |
 | [1357-apply-discount-every-n-orders](https://github.com/Rrohandewangan/Leetcode-/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Rrohandewangan/Leetcode-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/Rrohandewangan/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Rrohandewangan/Leetcode-/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2747-count-zero-request-servers](https://github.com/Rrohandewangan/Leetcode-/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Rrohandewangan/Leetcode-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -295,6 +297,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rrohandewangan/Leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rrohandewangan/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Rrohandewangan/Leetcode-/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Rrohandewangan/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Rrohandewangan/Leetcode-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Rrohandewangan/Leetcode-/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2747-count-zero-request-servers](https://github.com/Rrohandewangan/Leetcode-/tree/master/2747-count-zero-request-servers) |
@@ -718,4 +721,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Rrohandewangan/Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Rrohandewangan/Leetcode-/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
